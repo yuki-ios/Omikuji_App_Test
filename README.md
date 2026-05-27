@@ -17,8 +17,10 @@
 ---
 
 ## 設計
-<img width="721" height="591" alt="1" src="https://github.com/user-attachments/assets/a8196271-dc7c-42b6-b856-27f2d31b431f" />
+## 設計
 
-<img width="720" height="587" alt="2" src="https://github.com/user-attachments/assets/07290bcd-ed79-496d-a1db-5bf8f672fbbf" />
+![トップ画面](https://github.com/yuki-ios/Omikuji_App_Test/assets/058e5177-aea9-46a0-b292-e8f6620cf516)
 
-<img width="743" height="597" alt="3" src="https://github.com/user-attachments/assets/9a60b4fe-d265-4422-9133-6a77d7d4480c" />
+![今日の運勢画面](https://github.com/yuki-ios/Omikuji_App_Test/assets/537aa9e6-c2e8-407e-9fd4-f51f0836d714)
+
+![過去の運勢画面](https://github.com/yuki-ios/Omikuji_App_Test/assets/135443b5-42b9-49cc-ad02-e36daeb6ba7d)
