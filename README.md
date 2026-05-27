@@ -17,9 +17,6 @@
 ---
 
 ## 設計
-
-<img width="721" height="591" alt="Image" src="https://github.com/user-attachments/assets/af5bb4ed-725f-41c3-aca5-ef0231e006a5" />
-
-<img width="720" height="587" alt="Image" src="https://github.com/user-attachments/assets/b000c34c-8644-4587-9993-561019eaf752" />
-
-<img width="743" height="597" alt="Image" src="https://github.com/user-attachments/assets/830e2904-3a38-49e0-8db7-167dae118296" />
+<img width="721" height="591" alt="Image" src="https://github.com/user-attachments/assets/db33606d-a68e-47f3-b5d9-257fe54f2cd9" />
+<img width="720" height="587" alt="Image" src="https://github.com/user-attachments/assets/b56b70da-c360-4b05-952d-b7a6153d734c" />
+<img width="743" height="597" alt="Image" src="https://github.com/user-attachments/assets/ab565d19-d9d5-4bb8-845b-42f1710791cf" />
